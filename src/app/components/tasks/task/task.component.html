@@ -1,0 +1,12 @@
+<app-card>
+    
+    <article>
+        <h2>{{Task.title}}</h2>
+    <time datetime="">{{Task.date | date}}</time>
+    <p>{{Task.description}}</p>
+    
+    <p class="actions" *ngIf="!Task.completed">
+        <button (click)="onCompleteTask()">Completed</button>
+    </p>
+</article>
+</app-card>
